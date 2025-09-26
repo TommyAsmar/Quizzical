@@ -1,0 +1,42 @@
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+main > h1 {
+    font-family: 'Karla', sans-serif;
+    font-weight: 700;
+    font-size: 1.95rem;
+    color: #293264;
+}
+
+main > p {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 1rem;
+    color: #293264;
+    margin-top: 7px;
+}
+
+.start-btn{
+    width: 193px;
+    height: 52px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 1rem;
+    color: #F5F7FB;
+    background-color: #4D5B9E;
+    padding: 16px 28px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 15px;
+}
+
+main > button:hover {
+    background-color: #293264;
+}
